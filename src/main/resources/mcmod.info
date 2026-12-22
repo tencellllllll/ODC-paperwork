@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "odcpaperwork",
+    "name": "ODC Paperwork",
+    "description": "Adds report papers and placeable folders for OpenDataCenter.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["ODC Paperwork contributors"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
