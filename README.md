@@ -9,6 +9,7 @@ investigation gameplay system for OpenDataCenter.
 - A crafted **file folder** can be placed in the world and opened.
 - The folder has 18 slots and accepts only the two report-paper items.
 - Folder contents are saved with the world.
+- All three items are listed in the **ODC Paperwork** creative tab.
 
 The reports are currently placeholders: they do not yet contain live OpenDataCenter
 graphs or logs, and there are no investors, investigators, rewards, or raids yet.

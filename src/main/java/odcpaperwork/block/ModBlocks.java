@@ -26,11 +26,11 @@ public final class ModBlocks {
 
         @SubscribeEvent
         public static void registerItems(RegistryEvent.Register<Item> event) {
-            event.getRegistry().register(
-                    new ItemBlock(FILE_FOLDER)
-                            .setRegistryName(FILE_FOLDER.getRegistryName())
-                            .setTranslationKey(PaperworkMod.MOD_ID + ".file_folder")
-            );
+            ItemBlock folderItem = new ItemBlock(FILE_FOLDER);
+            folderItem.setRegistryName(FILE_FOLDER.getRegistryName());
+            folderItem.setTranslationKey(PaperworkMod.MOD_ID + ".file_folder");
+            folderItem.setCreativeTab(PaperworkMod.CREATIVE_TAB);
+            event.getRegistry().register(folderItem);
         }
     }
 }
