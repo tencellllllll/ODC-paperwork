@@ -1,7 +1,8 @@
 package odcpaperwork;
 
-import net.minecraft.util.ResourceLocation;
 import net.minecraft.creativetab.CreativeTabs;
+import net.minecraft.item.ItemStack;
+import net.minecraft.util.ResourceLocation;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.Mod.EventHandler;
 import net.minecraftforge.fml.common.event.FMLPreInitializationEvent;
@@ -24,8 +25,8 @@ public class PaperworkMod {
 
     public static final CreativeTabs CREATIVE_TAB = new CreativeTabs(MOD_ID) {
         @Override
-        public net.minecraft.item.Item getTabIconItem() {
-            return ModItems.GRAPH_REPORT;
+        public ItemStack createIcon() {
+            return new ItemStack(ModItems.GRAPH_REPORT);
         }
     };
 
