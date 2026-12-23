@@ -21,7 +21,7 @@ public class BlockFileFolder extends BlockContainer {
         setRegistryName(PaperworkMod.MOD_ID, "file_folder");
         setTranslationKey(PaperworkMod.MOD_ID + ".file_folder");
         setHardness(1.0F);
-        setCreativeTab(net.minecraft.creativetab.CreativeTabs.DECORATIONS);
+        setCreativeTab(PaperworkMod.CREATIVE_TAB);
     }
 
     @Override

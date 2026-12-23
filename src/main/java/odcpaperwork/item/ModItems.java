@@ -1,5 +1,6 @@
 package odcpaperwork.item;
 
+import net.minecraft.creativetab.CreativeTabs;
 import net.minecraft.item.Item;
 import net.minecraftforge.event.RegistryEvent;
 import net.minecraftforge.fml.common.Mod;
@@ -7,6 +8,7 @@ import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import odcpaperwork.PaperworkMod;
 
 public final class ModItems {
+    public static final CreativeTabs CREATIVE_TAB = PaperworkMod.CREATIVE_TAB;
     public static final Item GRAPH_REPORT = new ItemReportPaper("graph_report");
     public static final Item LOG_REPORT = new ItemReportPaper("log_report");
 

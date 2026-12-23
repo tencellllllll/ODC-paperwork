@@ -8,6 +8,6 @@ public class ItemReportPaper extends Item {
         setRegistryName(PaperworkMod.MOD_ID, name);
         setTranslationKey(PaperworkMod.MOD_ID + "." + name);
         setMaxStackSize(16);
-        setCreativeTab(net.minecraft.creativetab.CreativeTabs.MISC);
+        setCreativeTab(ModItems.CREATIVE_TAB);
     }
 }
